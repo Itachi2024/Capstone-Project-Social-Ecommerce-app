@@ -10,13 +10,12 @@ email: shub@example.com
 password: 12345678
 ```
 
-### Demo Video
-[![Watch the video](./ART/demo_video.mp4)](./ART/demo_video.mp4)
+
 
 ## 🌟 Complete SocioBuy Ecosystem
 
 - **📱 Android App** (This Repository): Mobile frontend
-- **🔧 Backend API**: [SocioBuy Backend](https://github.com/shubhamkumaar/socioBuy_backend) - FastAPI + Neo4j + Gemini AI for social commerce recommendations
+- **🔧 Backend API**: [SocioBuy Backend] - FastAPI + Neo4j + Gemini AI for social commerce recommendations
 
 ## ✨ Key Features
 
@@ -103,7 +102,7 @@ Login Page | SignUp Page | Home Page | Home Page2 | Shop Page | Bag Page
 
 1. **Clone the repository**
    ```bash
-   https://github.com/shubhamkumaar/socioBuy_app.git
+   git clone https://github.com/Itachi2024/Capstone-Project-Social-Ecommerce-app.git
    cd SocioBuy-App
    ```
 
@@ -129,7 +128,7 @@ Login Page | SignUp Page | Home Page | Home Page2 | Shop Page | Bag Page
 ## 🔧 Configuration
 
 ### Backend Integration
-Ensure the [SocioBuy Backend](https://github.com/shubhamkumaar/socioBuy_backend) is running and accessible. Update the API endpoints in:
+Ensure the [SocioBuy Backend](locally) is running and accessible. Update the API endpoints in:
 - `app/src/main/java/com/presentation/activity/RetrofitInstance.kt`
 
 
@@ -209,7 +208,7 @@ We welcome contributions! Please follow these steps:
 
 ## 🐛 Bug Reports & Feature Requests
 
-- **Bug Reports**: Use the [Issues](https://github.com/shubhamkumaar/SocioBuy-App/issues) section
+- **Bug Reports**: Use the [Issues](https://github.com/Itachi2024/Capstone-Project-Social-Ecommerce-app.git/issues) section
 - **Feature Requests**: Create a detailed issue with the "enhancement" label
 - **Security Issues**: Contact maintainers directly
 
@@ -218,7 +217,7 @@ We welcome contributions! Please follow these steps:
 ```
 MIT License
 
-Copyright (c) 2025 Shubham Kumar
+Copyright (c) 2025 Sourabh Joshi
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -242,9 +241,9 @@ SOFTWARE.
 ## 📞 Contact
 
 **Shubham Kumar**
-- GitHub: [@shubhamkumaar](https://github.com/shubhamkumaar)
-- Email: [your-email@example.com](mailto:your-email@example.com)
-- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)
+- GitHub: [@shubhamkumaar](https://github.com/Itachi2024)
+- Email: [your-email@example.com](mailto:sourabhjoshi2310@gmail.com)
+- LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/sourabhjoshi23)
 
 ## 🙏 Acknowledgments
 - **JahidHasan** [@jahidHasan](https://github.com/JahidHasanCO) for the initial android app.
@@ -265,8 +264,4 @@ If you found this project helpful, please consider:
 ---
 
 ## 📞 Contact - Team Connect
-
-- **Shubham Kumar**  [@shubhamkumaar](https://github.com/shubhamkumaar)
-- **Kanishk Sangwan**  [@Kan1shak](https://github.com/Kan1shak)
-- **Ritvik Anand**  [@RitvikAnand583](https://github.com/RitvikAnand583)
-- **Sourabh Joshi**  [@Itachi2024](https://github.com/Itachi2024)
+-**Sourabh Joshi**  [@Itachi2024](https://github.com/Itachi2024)
