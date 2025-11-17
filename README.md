@@ -241,8 +241,8 @@ SOFTWARE.
 ## 📞 Contact
 
 **Shubham Kumar**
-- GitHub: [@shubhamkumaar](https://github.com/Itachi2024)
-- Email: [your-email@example.com](mailto:sourabhjoshi2310@gmail.com)
+- GitHub: [@sourabhjoshi](https://github.com/Itachi2024)
+- Email: [sourabhjoshi2310@gmail.com](mailto:sourabhjoshi2310@gmail.com)
 - LinkedIn: [Your LinkedIn Profile](https://linkedin.com/in/sourabhjoshi23)
 
 ## 🙏 Acknowledgments
